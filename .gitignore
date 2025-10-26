@@ -1,0 +1,5 @@
+.dockerignore
+.venv
+bot_token.txt
+Dockerfile
+.idea
